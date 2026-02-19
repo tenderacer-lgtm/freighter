@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freight Back‑Office Support</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Optional custom font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    /* Simple fade-in animation for GSAP */
+    .fade-in { opacity: 0; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar (simple) -->
+  <nav class="bg-white shadow-sm py-4 px-6 md:px-12 flex justify-between items-center">
+    <div class="text-xl font-bold text-blue-600">FreightBackOffice</div>
+    <div>
+      <a href="#contact" class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition">Get Free Hours</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative bg-gray-900 text-white overflow-hidden">
+    <!-- Background image (realistic freight truck) -->
+    <img src="https://images.unsplash.com/photo-1601584115192-3e3c8b4e6f6d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" 
+         alt="Freight truck on highway" 
+         class="absolute inset-0 w-full h-full object-cover opacity-40">
+    <div class="relative container mx-auto px-6 py-24 md:py-32 text-center md:text-left z-10">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4 fade-in">Tired of drowning in freight paperwork?</h1>
+      <p class="text-xl md:text-2xl mb-8 max-w-2xl fade-in">I handle your back‑office documentation—rate cons, PODs, carrier packets—so you can focus on closing loads.</p>
+      <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white text-lg px-8 py-3 rounded-lg shadow-lg transition fade-in">Claim Your First 5 Hours Free →</a>
+    </div>
+  </section>
+
+  <!-- Problem Section: Paperwork overload -->
+  <section class="py-20 px-6 bg-white">
+    <div class="container mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div class="fade-in">
+        <h2 class="text-3xl font-bold mb-4">The paperwork trap</h2>
+        <p class="text-gray-600 text-lg mb-4">You became a broker to move freight, not to chase documents. But every load brings a flood of rate confirmations, bills of lading, invoices, and carrier packets.</p>
+        <p class="text-gray-600 text-lg">According to a recent survey, <span class="font-semibold text-blue-600">70% of brokers</span> say incorrect paperwork is their #1 headache. It’s eating 10–15 hours of your week—hours you could spend closing deals.</p>
+      </div>
+      <div class="fade-in">
+        <!-- Realistic messy desk photo -->
+        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" 
+             alt="Messy desk with papers" 
+             class="rounded-lg shadow-xl">
+      </div>
+    </div>
+  </section>
+
+  <!-- Solution Section: I handle it -->
+  <section class="py-20 px-6 bg-gray-100">
+    <div class="container mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div class="order-2 md:order-1 fade-in">
+        <!-- Realistic photo of person working remotely -->
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" 
+             alt="Professional working remotely" 
+             class="rounded-lg shadow-xl">
+      </div>
+      <div class="order-1 md:order-2 fade-in">
+        <h2 class="text-3xl font-bold mb-4">I’m your remote back‑office partner</h2>
+        <p class="text-gray-600 text-lg mb-4">Think of me as an extension of your team. I handle the boring, repetitive stuff so you can do what you do best—sell and build relationships.</p>
+        <p class="text-gray-600 text-lg">I work with the tools you already use (TMS, Excel, Google Docs) and I’m fluent in freight lingo. No training needed on your side.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits / Services -->
+  <section class="py-20 px-6 bg-white">
+    <div class="container mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-12 fade-in">What I take off your plate</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Benefit 1 -->
+        <div class="p-6 border rounded-lg shadow-sm hover:shadow-md transition fade-in">
+          <div class="text-5xl mb-4">📄</div>
+          <h3 class="text-xl font-semibold mb-2">Document collection</h3>
+          <p class="text-gray-600">Rate confirmations, bills of lading, proofs of delivery—I gather and organize everything.</p>
+        </div>
+        <!-- Benefit 2 -->
+        <div class="p-6 border rounded-lg shadow-sm hover:shadow-md transition fade-in">
+          <div class="text-5xl mb-4">🧾</div>
+          <h3 class="text-xl font-semibold mb-2">Invoice auditing</h3>
+          <p class="text-gray-600">I double‑check invoices against PODs and rate cons, flagging discrepancies before you pay.</p>
+        </div>
+        <!-- Benefit 3 -->
+        <div class="p-6 border rounded-lg shadow-sm hover:shadow-md transition fade-in">
+          <div class="text-5xl mb-4">🚛</div>
+          <h3 class="text-xl font-semibold mb-2">Carrier onboarding</h3>
+          <p class="text-gray-600">I collect W‑9s, insurance certificates, and authority docs—complete and compliant.</p>
+        </div>
+        <!-- Benefit 4 -->
+        <div class="p-6 border rounded-lg shadow-sm hover:shadow-md transition fade-in">
+          <div class="text-5xl mb-4">💻</div>
+          <h3 class="text-xl font-semibold mb-2">TMS data entry</h3>
+          <p class="text-gray-600">Accurate, timely updates so your system always reflects reality.</p>
+        </div>
+        <!-- Benefit 5 -->
+        <div class="p-6 border rounded-lg shadow-sm hover:shadow-md transition fade-in">
+          <div class="text-5xl mb-4">📧</div>
+          <h3 class="text-xl font-semibold mb-2">Email tracking</h3>
+          <p class="text-gray-600">I monitor load‑related emails and flag urgent items so nothing slips through.</p>
+        </div>
+        <!-- Benefit 6 -->
+        <div class="p-6 border rounded-lg shadow-sm hover:shadow-md transition fade-in">
+          <div class="text-5xl mb-4">🤝</div>
+          <h3 class="text-xl font-semibold mb-2">Month‑to‑month</h3>
+          <p class="text-gray-600">No long‑term contracts. You can cancel anytime. First 5 hours free.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof / Testimonial -->
+  <section class="py-16 px-6 bg-blue-50">
+    <div class="container mx-auto max-w-3xl text-center">
+      <div class="fade-in">
+        <svg class="w-10 h-10 mx-auto text-blue-400 mb-4" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+        </svg>
+        <p class="text-xl italic text-gray-700 mb-4">“Since outsourcing paperwork to [Your Name], I’ve saved 10+ hours a week and stopped missing invoice deadlines. It’s like having a dedicated ops person without the full‑time cost.”</p>
+        <p class="font-semibold">— Mark T., Independent Freight Broker</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call-to-Action Form (Contact) -->
+  <section id="contact" class="py-20 px-6 bg-white">
+    <div class="container mx-auto max-w-2xl">
+      <h2 class="text-3xl font-bold text-center mb-4 fade-in">Ready to ditch the paperwork?</h2>
+      <p class="text-center text-gray-600 mb-10 fade-in">Claim your <span class="font-bold text-blue-600">first 5 hours free</span>. No obligation. Just tell me about your biggest headache.</p>
+      <form action="#" method="POST" class="space-y-6 fade-in">
+        <div class="grid md:grid-cols-2 gap-6">
+          <div>
+            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+            <input type="text" id="name" name="name" required class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+            <input type="email" id="email" name="email" required class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+          </div>
+        </div>
+        <div>
+          <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Phone (optional)</label>
+          <input type="tel" id="phone" name="phone" class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+        </div>
+        <div>
+          <label for="message" class="block text-sm font-medium text-gray-700 mb-1">What’s your biggest paperwork headache?</label>
+          <textarea id="message" name="message" rows="4" required class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="e.g., POD collection takes too long, invoice discrepancies..."></textarea>
+        </div>
+        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition text-lg">Claim Free Hours →</button>
+      </form>
+      <p class="text-xs text-gray-500 text-center mt-6">By submitting, you agree to our privacy policy. No spam, ever.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-gray-300 py-8 px-6">
+    <div class="container mx-auto text-center">
+      <p class="mb-2">© 2026 FreightBackOffice. All rights reserved.</p>
+      <p class="text-sm">Photos by <a href="https://unsplash.com" class="underline hover:text-white">Unsplash</a> (free for commercial use).</p>
+    </div>
+  </footer>
+
+  <!-- GSAP Animations -->
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Fade in elements as they appear in viewport
+    gsap.utils.toArray('.fade-in').forEach(element => {
+      gsap.fromTo(element, 
+        { opacity: 0, y: 30 },
+        {
+          opacity: 1,
+          y: 0,
+          duration: 1,
+          scrollTrigger: {
+            trigger: element,
+            start: 'top 80%',
+            end: 'bottom 20%',
+            toggleActions: 'play none none reverse'
+          }
+        }
+      );
+    });
+
+    // Additional animation for hero text (fade in on load)
+    window.addEventListener('load', () => {
+      gsap.from('.hero h1, .hero p, .hero a', { opacity: 0, y: 30, duration: 1, stagger: 0.2 });
+    });
+  </script>
+</body>
+</html>
